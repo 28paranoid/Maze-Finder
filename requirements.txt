@@ -1,0 +1,5 @@
+# This project uses built-in Java libraries (Swing, AWT, ImageIO).
+# No external dependencies (like Maven or Gradle packages) are required.
+
+# Requirements:
+Java Development Kit (JDK) >= 8
